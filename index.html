@@ -1,0 +1,1623 @@
+<!DOCTYPE html>
+
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SNOB — Corporate Identity Guide</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,700;1,9..40,300&family=Bebas+Neue&display=swap" rel="stylesheet">
+<style>
+  :root {
+    /* ── SNOB CORE PALETTE ── */
+    --black:       #0A0A0A;
+    --white:       #F5F4F0;
+    --off-white:   #EBEBEB;
+    --amber:       #E8A020;
+    --amber-hot:   #FF8C00;
+    --amber-pale:  #FFF3D6;
+    --green-live:  #22C55E;
+    --grey-1:      #1A1A1A;
+    --grey-2:      #2A2A2A;
+    --grey-3:      #444444;
+    --grey-4:      #888888;
+    --grey-5:      #BBBBBB;
+
+```
+/* ── FONTS ── */
+--font-display: 'Bebas Neue', sans-serif;
+--font-mono:    'Space Mono', monospace;
+--font-body:    'DM Sans', sans-serif;
+
+/* ── SPACING ── */
+--gap: 2rem;
+--radius: 2px;
+```
+
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { scroll-behavior: smooth; }
+
+body {
+background: var(–black);
+color: var(–white);
+font-family: var(–font-body);
+font-size: 16px;
+line-height: 1.6;
+overflow-x: hidden;
+}
+
+/* ── SCROLLBAR ── */
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: var(–grey-1); }
+::-webkit-scrollbar-thumb { background: var(–amber); }
+
+/* ── NAV ── */
+nav {
+position: fixed;
+top: 0; left: 0; right: 0;
+z-index: 100;
+background: rgba(10,10,10,0.92);
+backdrop-filter: blur(12px);
+border-bottom: 1px solid var(–grey-2);
+display: flex;
+align-items: center;
+justify-content: space-between;
+padding: 0 2rem;
+height: 56px;
+}
+
+.nav-logo {
+font-family: var(–font-display);
+font-size: 1.5rem;
+letter-spacing: 0.15em;
+color: var(–amber);
+text-decoration: none;
+}
+
+.nav-links {
+display: flex;
+gap: 1.5rem;
+list-style: none;
+}
+
+.nav-links a {
+font-family: var(–font-mono);
+font-size: 0.7rem;
+letter-spacing: 0.1em;
+color: var(–grey-4);
+text-decoration: none;
+text-transform: uppercase;
+transition: color 0.2s;
+}
+
+.nav-links a:hover { color: var(–amber); }
+
+/* ── HERO ── */
+.hero {
+min-height: 100vh;
+display: flex;
+flex-direction: column;
+align-items: center;
+justify-content: center;
+text-align: center;
+padding: 6rem 2rem 4rem;
+position: relative;
+overflow: hidden;
+}
+
+.hero::before {
+content: ‘SNOB’;
+position: absolute;
+font-family: var(–font-display);
+font-size: clamp(12rem, 30vw, 28rem);
+color: var(–grey-1);
+top: 50%;
+left: 50%;
+transform: translate(-50%, -50%);
+pointer-events: none;
+user-select: none;
+white-space: nowrap;
+}
+
+.hero-eyebrow {
+font-family: var(–font-mono);
+font-size: 0.7rem;
+letter-spacing: 0.3em;
+color: var(–amber);
+text-transform: uppercase;
+margin-bottom: 1rem;
+position: relative;
+}
+
+.hero-title {
+font-family: var(–font-display);
+font-size: clamp(3.5rem, 10vw, 9rem);
+letter-spacing: 0.05em;
+line-height: 1;
+position: relative;
+color: var(–white);
+}
+
+.hero-sub {
+font-family: var(–font-body);
+font-size: 1rem;
+color: var(–grey-4);
+max-width: 420px;
+margin-top: 1.5rem;
+font-weight: 300;
+position: relative;
+}
+
+.hero-badge {
+display: inline-flex;
+align-items: center;
+gap: 0.5rem;
+background: var(–grey-1);
+border: 1px solid var(–grey-2);
+padding: 0.4rem 1rem;
+border-radius: 999px;
+font-family: var(–font-mono);
+font-size: 0.65rem;
+letter-spacing: 0.1em;
+color: var(–grey-4);
+margin-top: 2.5rem;
+position: relative;
+}
+
+.dot-live {
+width: 7px; height: 7px;
+background: var(–green-live);
+border-radius: 50%;
+animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+0%, 100% { opacity: 1; transform: scale(1); }
+50% { opacity: 0.5; transform: scale(0.85); }
+}
+
+/* ── SECTION BASE ── */
+section {
+padding: 6rem 2rem;
+max-width: 1200px;
+margin: 0 auto;
+}
+
+.section-label {
+font-family: var(–font-mono);
+font-size: 0.65rem;
+letter-spacing: 0.3em;
+color: var(–amber);
+text-transform: uppercase;
+margin-bottom: 0.75rem;
+}
+
+.section-title {
+font-family: var(–font-display);
+font-size: clamp(2.5rem, 5vw, 4.5rem);
+letter-spacing: 0.04em;
+line-height: 1;
+color: var(–white);
+margin-bottom: 3rem;
+}
+
+.divider {
+border: none;
+border-top: 1px solid var(–grey-2);
+margin: 0;
+}
+
+/* ── COLOUR SYSTEM ── */
+.color-grid {
+display: grid;
+grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+gap: 1rem;
+}
+
+.color-card {
+border-radius: var(–radius);
+overflow: hidden;
+border: 1px solid var(–grey-2);
+transition: transform 0.2s;
+}
+
+.color-card:hover { transform: translateY(-3px); }
+
+.color-swatch {
+height: 100px;
+position: relative;
+}
+
+.color-swatch-copy {
+position: absolute;
+bottom: 6px; right: 8px;
+font-family: var(–font-mono);
+font-size: 0.6rem;
+opacity: 0.5;
+}
+
+.color-info {
+background: var(–grey-1);
+padding: 0.75rem;
+}
+
+.color-name {
+font-family: var(–font-mono);
+font-size: 0.7rem;
+font-weight: 700;
+color: var(–white);
+text-transform: uppercase;
+letter-spacing: 0.08em;
+}
+
+.color-hex {
+font-family: var(–font-mono);
+font-size: 0.65rem;
+color: var(–grey-4);
+margin-top: 2px;
+}
+
+.color-use {
+font-size: 0.65rem;
+color: var(–grey-5);
+margin-top: 4px;
+font-family: var(–font-body);
+font-weight: 300;
+}
+
+/* ── TYPOGRAPHY ── */
+.type-specimen {
+margin-bottom: 3rem;
+padding-bottom: 3rem;
+border-bottom: 1px solid var(–grey-2);
+}
+
+.type-specimen:last-child { border-bottom: none; }
+
+.type-meta {
+display: flex;
+gap: 1.5rem;
+margin-bottom: 1rem;
+flex-wrap: wrap;
+}
+
+.type-tag {
+font-family: var(–font-mono);
+font-size: 0.6rem;
+letter-spacing: 0.15em;
+text-transform: uppercase;
+background: var(–grey-2);
+padding: 0.25rem 0.6rem;
+color: var(–amber);
+}
+
+.type-roles {
+display: flex;
+flex-direction: column;
+gap: 0.5rem;
+margin-top: 1.5rem;
+}
+
+.type-role-row {
+display: flex;
+gap: 1rem;
+align-items: baseline;
+flex-wrap: wrap;
+}
+
+.type-role-label {
+font-family: var(–font-mono);
+font-size: 0.6rem;
+color: var(–grey-4);
+min-width: 130px;
+text-transform: uppercase;
+letter-spacing: 0.1em;
+}
+
+/* ── LOGO SECTION ── */
+.logo-grid {
+display: grid;
+grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+gap: 1rem;
+}
+
+.logo-box {
+border: 1px solid var(–grey-2);
+border-radius: var(–radius);
+padding: 3rem 2rem;
+display: flex;
+flex-direction: column;
+align-items: center;
+gap: 1.5rem;
+position: relative;
+transition: border-color 0.2s;
+}
+
+.logo-box:hover { border-color: var(–amber); }
+
+.logo-box-label {
+font-family: var(–font-mono);
+font-size: 0.6rem;
+letter-spacing: 0.15em;
+text-transform: uppercase;
+color: var(–grey-4);
+position: absolute;
+top: 0.75rem; left: 1rem;
+}
+
+.logo-wordmark {
+font-family: var(–font-display);
+letter-spacing: 0.12em;
+line-height: 1;
+}
+
+.logo-monogram {
+width: 52px; height: 52px;
+background: var(–amber);
+color: var(–black);
+display: flex;
+align-items: center;
+justify-content: center;
+font-family: var(–font-display);
+font-size: 1.4rem;
+letter-spacing: 0.05em;
+border-radius: 6px;
+}
+
+.logo-dark { background: var(–black); }
+.logo-light { background: var(–white); }
+.logo-amber-bg { background: var(–amber); }
+
+/* ── COMPONENTS ── */
+.component-grid {
+display: grid;
+grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+gap: 1.5rem;
+}
+
+.component-card {
+background: var(–grey-1);
+border: 1px solid var(–grey-2);
+border-radius: var(–radius);
+padding: 2rem;
+}
+
+.component-title {
+font-family: var(–font-mono);
+font-size: 0.65rem;
+letter-spacing: 0.15em;
+text-transform: uppercase;
+color: var(–amber);
+margin-bottom: 1.5rem;
+}
+
+/* Buttons */
+.btn-row { display: flex; gap: 1rem; flex-wrap: wrap; align-items: center; }
+
+.btn {
+display: inline-flex;
+align-items: center;
+gap: 0.5rem;
+padding: 0.75rem 1.5rem;
+font-family: var(–font-mono);
+font-size: 0.75rem;
+font-weight: 700;
+letter-spacing: 0.1em;
+text-transform: uppercase;
+border: none;
+cursor: pointer;
+transition: all 0.15s;
+text-decoration: none;
+border-radius: var(–radius);
+}
+
+.btn-primary {
+background: var(–amber);
+color: var(–black);
+}
+.btn-primary:hover { background: var(–amber-hot); transform: translateY(-1px); }
+
+.btn-outline {
+background: transparent;
+color: var(–white);
+border: 1px solid var(–grey-3);
+}
+.btn-outline:hover { border-color: var(–amber); color: var(–amber); }
+
+.btn-ghost {
+background: transparent;
+color: var(–grey-4);
+border: 1px solid transparent;
+padding-left: 0;
+}
+.btn-ghost:hover { color: var(–white); }
+
+.btn-sm { padding: 0.5rem 1rem; font-size: 0.65rem; }
+
+/* Badge */
+.badge {
+display: inline-flex;
+align-items: center;
+gap: 0.4rem;
+padding: 0.3rem 0.8rem;
+border-radius: 999px;
+font-family: var(–font-mono);
+font-size: 0.6rem;
+letter-spacing: 0.1em;
+text-transform: uppercase;
+}
+
+.badge-live { background: rgba(34,197,94,0.15); color: var(–green-live); border: 1px solid rgba(34,197,94,0.3); }
+.badge-amber { background: var(–amber-pale); color: var(–black); }
+.badge-outline { border: 1px solid var(–grey-3); color: var(–grey-4); }
+
+/* Pricing card */
+.pricing-demo {
+background: var(–grey-1);
+border: 1px solid var(–grey-2);
+padding: 2rem;
+border-radius: var(–radius);
+position: relative;
+transition: border-color 0.25s;
+}
+
+.pricing-demo:hover { border-color: var(–amber); }
+
+.pricing-demo.featured { border-color: var(–amber); }
+
+.pricing-demo.featured::before {
+content: ‘EMPFOHLEN’;
+position: absolute;
+top: -1px; right: 1.5rem;
+background: var(–amber);
+color: var(–black);
+font-family: var(–font-mono);
+font-size: 0.55rem;
+font-weight: 700;
+letter-spacing: 0.15em;
+padding: 0.2rem 0.6rem;
+}
+
+.pricing-plan { font-family: var(–font-mono); font-size: 0.65rem; letter-spacing: 0.2em; color: var(–amber); text-transform: uppercase; margin-bottom: 0.5rem; }
+.pricing-price { font-family: var(–font-display); font-size: 3rem; line-height: 1; color: var(–white); }
+.pricing-period { font-family: var(–font-mono); font-size: 0.65rem; color: var(–grey-4); margin-left: 4px; }
+.pricing-list { list-style: none; margin: 1.5rem 0; display: flex; flex-direction: column; gap: 0.6rem; }
+.pricing-list li { font-size: 0.85rem; font-weight: 300; color: var(–grey-5); display: flex; align-items: center; gap: 0.5rem; }
+.pricing-list li::before { content: ‘—’; color: var(–amber); font-family: var(–font-mono); }
+
+/* Chat widget demo */
+.chat-widget-demo {
+background: var(–grey-1);
+border: 1px solid var(–grey-2);
+border-radius: 12px;
+overflow: hidden;
+width: 260px;
+}
+
+.chat-header {
+background: var(–grey-2);
+padding: 0.75rem 1rem;
+display: flex;
+align-items: center;
+gap: 0.5rem;
+border-bottom: 1px solid var(–grey-3);
+}
+
+.chat-avatar {
+width: 28px; height: 28px;
+background: var(–amber);
+border-radius: 50%;
+display: flex; align-items: center; justify-content: center;
+font-family: var(–font-display);
+font-size: 0.7rem;
+color: var(–black);
+}
+
+.chat-name { font-family: var(–font-mono); font-size: 0.7rem; font-weight: 700; color: var(–white); }
+.chat-status { font-size: 0.6rem; color: var(–green-live); font-family: var(–font-mono); }
+
+.chat-body { padding: 1rem; display: flex; flex-direction: column; gap: 0.75rem; }
+
+.chat-bubble {
+padding: 0.6rem 0.9rem;
+border-radius: 8px;
+font-size: 0.8rem;
+max-width: 85%;
+line-height: 1.4;
+font-family: var(–font-body);
+font-weight: 300;
+}
+
+.chat-bubble-snob { background: var(–grey-2); color: var(–white); align-self: flex-start; }
+.chat-bubble-user { background: var(–amber); color: var(–black); align-self: flex-end; }
+
+/* Input bar */
+.chat-input-bar {
+background: var(–grey-2);
+border-top: 1px solid var(–grey-3);
+padding: 0.6rem 0.75rem;
+display: flex;
+align-items: center;
+gap: 0.5rem;
+}
+
+.chat-input-bar input {
+flex: 1;
+background: none;
+border: none;
+outline: none;
+font-family: var(–font-body);
+font-size: 0.75rem;
+color: var(–grey-4);
+}
+
+.chat-send {
+width: 26px; height: 26px;
+background: var(–amber);
+border: none;
+border-radius: 50%;
+cursor: pointer;
+display: flex; align-items: center; justify-content: center;
+color: var(–black);
+font-size: 0.7rem;
+transition: background 0.15s;
+}
+
+.chat-send:hover { background: var(–amber-hot); }
+
+/* ── SPACING & GRID ── */
+.spacing-row {
+display: flex;
+align-items: center;
+gap: 1rem;
+margin-bottom: 0.75rem;
+}
+
+.spacing-block {
+background: var(–amber);
+opacity: 0.6;
+height: 24px;
+border-radius: 1px;
+}
+
+.spacing-label {
+font-family: var(–font-mono);
+font-size: 0.65rem;
+color: var(–grey-4);
+min-width: 80px;
+}
+
+/* ── MOTION SECTION ── */
+.motion-demo {
+display: flex;
+gap: 1.5rem;
+flex-wrap: wrap;
+}
+
+.motion-box {
+width: 80px; height: 80px;
+background: var(–grey-2);
+border: 1px solid var(–grey-3);
+display: flex; align-items: center; justify-content: center;
+font-family: var(–font-mono);
+font-size: 0.6rem;
+color: var(–grey-4);
+cursor: pointer;
+transition: all 0.2s;
+text-align: center;
+line-height: 1.3;
+}
+
+.motion-box.hover-lift:hover { transform: translateY(-4px); border-color: var(–amber); color: var(–amber); }
+.motion-box.hover-scale:hover { transform: scale(1.08); background: var(–grey-1); color: var(–white); }
+.motion-box.hover-fill:hover { background: var(–amber); color: var(–black); border-color: var(–amber); }
+.motion-box.hover-glow:hover { box-shadow: 0 0 24px rgba(232,160,32,0.4); border-color: var(–amber); }
+
+.motion-pulse {
+width: 80px; height: 80px;
+background: var(–grey-2);
+border: 1px solid var(–grey-3);
+display: flex; align-items: center; justify-content: center;
+font-family: var(–font-mono);
+font-size: 0.6rem;
+color: var(–green-live);
+animation: border-pulse 2.5s ease-in-out infinite;
+text-align: center;
+line-height: 1.3;
+}
+
+@keyframes border-pulse {
+0%, 100% { border-color: var(–grey-3); }
+50% { border-color: var(–green-live); box-shadow: 0 0 16px rgba(34,197,94,0.25); }
+}
+
+/* ── VOICE / DIGITAL IDENTITY ── */
+.voice-grid {
+display: grid;
+grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+gap: 1rem;
+}
+
+.voice-card {
+border: 1px solid var(–grey-2);
+padding: 1.5rem;
+border-radius: var(–radius);
+background: var(–grey-1);
+}
+
+.voice-card h4 {
+font-family: var(–font-mono);
+font-size: 0.65rem;
+letter-spacing: 0.15em;
+text-transform: uppercase;
+color: var(–amber);
+margin-bottom: 1rem;
+}
+
+.voice-do { color: var(–green-live); font-weight: 700; }
+.voice-dont { color: #EF4444; font-weight: 700; }
+
+.voice-example {
+font-size: 0.85rem;
+font-weight: 300;
+color: var(–grey-5);
+margin-top: 0.5rem;
+line-height: 1.5;
+border-left: 2px solid var(–grey-3);
+padding-left: 0.75rem;
+}
+
+/* ── EMAIL SPEC ── */
+.email-spec {
+background: var(–grey-1);
+border: 1px solid var(–grey-2);
+padding: 2rem;
+border-radius: var(–radius);
+}
+
+.spec-row {
+display: flex;
+gap: 1.5rem;
+padding: 0.75rem 0;
+border-bottom: 1px solid var(–grey-2);
+align-items: flex-start;
+}
+
+.spec-row:last-child { border-bottom: none; }
+
+.spec-key {
+font-family: var(–font-mono);
+font-size: 0.65rem;
+letter-spacing: 0.1em;
+text-transform: uppercase;
+color: var(–grey-4);
+min-width: 160px;
+padding-top: 2px;
+}
+
+.spec-value {
+font-size: 0.9rem;
+color: var(–white);
+font-weight: 300;
+}
+
+.spec-value strong { font-weight: 700; color: var(–amber); }
+
+/* ── ICON SYSTEM ── */
+.icon-grid {
+display: flex;
+flex-wrap: wrap;
+gap: 1rem;
+}
+
+.icon-item {
+display: flex;
+flex-direction: column;
+align-items: center;
+gap: 0.5rem;
+width: 80px;
+}
+
+.icon-box {
+width: 48px; height: 48px;
+background: var(–grey-2);
+border: 1px solid var(–grey-3);
+border-radius: 6px;
+display: flex; align-items: center; justify-content: center;
+font-size: 1.2rem;
+transition: all 0.2s;
+}
+
+.icon-box:hover { background: var(–amber); border-color: var(–amber); }
+
+.icon-label {
+font-family: var(–font-mono);
+font-size: 0.55rem;
+color: var(–grey-4);
+text-align: center;
+letter-spacing: 0.05em;
+text-transform: uppercase;
+}
+
+/* ── PRINT SECTION ── */
+.print-cols {
+display: grid;
+grid-template-columns: 1fr 1fr;
+gap: 1.5rem;
+}
+
+@media (max-width: 700px) {
+.print-cols { grid-template-columns: 1fr; }
+.component-grid { grid-template-columns: 1fr; }
+.logo-grid { grid-template-columns: 1fr 1fr; }
+.nav-links { display: none; }
+}
+
+/* ── FULL-BLEED SECTIONS ── */
+.full-bleed {
+background: var(–grey-1);
+border-top: 1px solid var(–grey-2);
+border-bottom: 1px solid var(–grey-2);
+padding: 5rem 2rem;
+}
+
+.full-bleed-inner {
+max-width: 1200px;
+margin: 0 auto;
+}
+
+.rule-list {
+display: flex;
+flex-direction: column;
+gap: 0;
+}
+
+.rule-item {
+display: flex;
+gap: 2rem;
+padding: 1.25rem 0;
+border-bottom: 1px solid var(–grey-2);
+align-items: flex-start;
+}
+
+.rule-item:last-child { border-bottom: none; }
+
+.rule-num {
+font-family: var(–font-mono);
+font-size: 0.65rem;
+color: var(–amber);
+min-width: 32px;
+padding-top: 3px;
+}
+
+.rule-text { font-size: 0.95rem; font-weight: 300; color: var(–grey-5); line-height: 1.6; }
+.rule-text strong { color: var(–white); font-weight: 500; }
+
+/* ── FOOTER ── */
+footer {
+background: var(–black);
+border-top: 1px solid var(–grey-2);
+padding: 2.5rem 2rem;
+text-align: center;
+}
+
+.footer-logo { font-family: var(–font-display); font-size: 2.5rem; letter-spacing: 0.15em; color: var(–amber); }
+.footer-sub { font-family: var(–font-mono); font-size: 0.6rem; letter-spacing: 0.2em; color: var(–grey-4); text-transform: uppercase; margin-top: 0.5rem; }
+
+/* ── SECTION SCROLL ANIMATION ── */
+.fade-in {
+opacity: 0;
+transform: translateY(20px);
+transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+.fade-in.visible {
+opacity: 1;
+transform: translateY(0);
+}
+
+/* ── COPY CHIP ── */
+.copyable {
+cursor: pointer;
+position: relative;
+}
+
+.copyable::after {
+content: ‘KOPIERT’;
+position: absolute;
+top: -28px; left: 50%;
+transform: translateX(-50%);
+background: var(–amber);
+color: var(–black);
+font-family: var(–font-mono);
+font-size: 0.55rem;
+font-weight: 700;
+letter-spacing: 0.1em;
+padding: 3px 8px;
+opacity: 0;
+transition: opacity 0.2s;
+pointer-events: none;
+white-space: nowrap;
+}
+
+.copyable.copied::after { opacity: 1; }
+
+/* ── TABLE OF CONTENTS ── */
+.toc {
+display: grid;
+grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+gap: 0;
+border: 1px solid var(–grey-2);
+border-radius: var(–radius);
+overflow: hidden;
+margin-top: 2rem;
+}
+
+.toc-item {
+padding: 1rem 1.25rem;
+border-right: 1px solid var(–grey-2);
+border-bottom: 1px solid var(–grey-2);
+text-decoration: none;
+display: flex;
+align-items: center;
+gap: 0.75rem;
+transition: background 0.15s;
+}
+
+.toc-item:hover { background: var(–grey-1); }
+
+.toc-num { font-family: var(–font-mono); font-size: 0.6rem; color: var(–amber); }
+.toc-name { font-family: var(–font-body); font-size: 0.8rem; font-weight: 500; color: var(–white); }
+
+/* ── CMYK TABLE ── */
+.cmyk-row {
+display: flex;
+gap: 1rem;
+flex-wrap: wrap;
+}
+
+.cmyk-card {
+flex: 1;
+min-width: 140px;
+background: var(–grey-1);
+border: 1px solid var(–grey-2);
+border-radius: var(–radius);
+overflow: hidden;
+}
+
+.cmyk-swatch { height: 60px; }
+.cmyk-data { padding: 0.75rem; }
+.cmyk-name { font-family: var(–font-mono); font-size: 0.65rem; font-weight: 700; color: var(–white); text-transform: uppercase; letter-spacing: 0.08em; }
+.cmyk-vals { font-family: var(–font-mono); font-size: 0.58rem; color: var(–grey-4); margin-top: 4px; line-height: 1.7; }
+
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+
+<nav>
+  <a href="#top" class="nav-logo">SNOB</a>
+  <ul class="nav-links">
+    <li><a href="#farben">Farben</a></li>
+    <li><a href="#schriften">Schriften</a></li>
+    <li><a href="#logo">Logo</a></li>
+    <li><a href="#komponenten">Komponenten</a></li>
+    <li><a href="#digital">Digital</a></li>
+    <li><a href="#print">Print</a></li>
+    <li><a href="#stimme">Stimme</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+
+<div class="hero" id="top">
+  <div class="hero-eyebrow">Corporate Identity Guide — Version 1.0</div>
+  <h1 class="hero-title">SNOB CI</h1>
+  <p class="hero-sub">Network-Operated Brain · Basel, Switzerland<br>Das vollständige Markensystem. Kompromisslos.</p>
+  <div class="hero-badge">
+    <span class="dot-live"></span>
+    Swiss Made · goSNOB.ai · © 2026
+  </div>
+
+  <div class="toc">
+    <a href="#farben" class="toc-item"><span class="toc-num">01</span><span class="toc-name">Farbsystem</span></a>
+    <a href="#schriften" class="toc-item"><span class="toc-num">02</span><span class="toc-name">Typografie</span></a>
+    <a href="#logo" class="toc-item"><span class="toc-num">03</span><span class="toc-name">Logo & Marke</span></a>
+    <a href="#komponenten" class="toc-item"><span class="toc-num">04</span><span class="toc-name">Komponenten</span></a>
+    <a href="#motion" class="toc-item"><span class="toc-num">05</span><span class="toc-name">Motion</span></a>
+    <a href="#digital" class="toc-item"><span class="toc-num">06</span><span class="toc-name">Digital Rules</span></a>
+    <a href="#print" class="toc-item"><span class="toc-num">07</span><span class="toc-name">Print & E-Mail</span></a>
+    <a href="#stimme" class="toc-item"><span class="toc-num">08</span><span class="toc-name">Sprache & Ton</span></a>
+  </div>
+</div>
+
+<hr class="divider">
+
+<!-- 01 FARBEN -->
+
+<section id="farben" class="fade-in">
+  <div class="section-label">01 — Farbsystem</div>
+  <h2 class="section-title">Farben</h2>
+
+  <div class="section-label" style="margin-bottom:1rem;">Primärpalette</div>
+  <div class="color-grid">
+    <div class="color-card">
+      <div class="color-swatch" style="background:#0A0A0A;"><span class="color-swatch-copy" style="color:#444">HEX</span></div>
+      <div class="color-info">
+        <div class="color-name">Black</div>
+        <div class="color-hex">#0A0A0A</div>
+        <div class="color-use">Hintergründe, Kontrast</div>
+      </div>
+    </div>
+    <div class="color-card">
+      <div class="color-swatch" style="background:#E8A020;"></div>
+      <div class="color-info">
+        <div class="color-name">Amber</div>
+        <div class="color-hex">#E8A020</div>
+        <div class="color-use">Primär-Akzent, CTAs, Links</div>
+      </div>
+    </div>
+    <div class="color-card">
+      <div class="color-swatch" style="background:#F5F4F0;"></div>
+      <div class="color-info">
+        <div class="color-name">Off-White</div>
+        <div class="color-hex">#F5F4F0</div>
+        <div class="color-use">Texte auf Dunkel, Headline</div>
+      </div>
+    </div>
+    <div class="color-card">
+      <div class="color-swatch" style="background:#FF8C00;"></div>
+      <div class="color-info">
+        <div class="color-name">Amber Hot</div>
+        <div class="color-hex">#FF8C00</div>
+        <div class="color-use">Hover-States, Emphasis</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="section-label" style="margin-top:3rem;margin-bottom:1rem;">Grausystem</div>
+  <div class="color-grid">
+    <div class="color-card">
+      <div class="color-swatch" style="background:#1A1A1A;"></div>
+      <div class="color-info"><div class="color-name">Grey 1</div><div class="color-hex">#1A1A1A</div><div class="color-use">Karten, Panels</div></div>
+    </div>
+    <div class="color-card">
+      <div class="color-swatch" style="background:#2A2A2A;"></div>
+      <div class="color-info"><div class="color-name">Grey 2</div><div class="color-hex">#2A2A2A</div><div class="color-use">Borders, Divider</div></div>
+    </div>
+    <div class="color-card">
+      <div class="color-swatch" style="background:#444444;"></div>
+      <div class="color-info"><div class="color-name">Grey 3</div><div class="color-hex">#444444</div><div class="color-use">Outline-Buttons</div></div>
+    </div>
+    <div class="color-card">
+      <div class="color-swatch" style="background:#888888;"></div>
+      <div class="color-info"><div class="color-name">Grey 4</div><div class="color-hex">#888888</div><div class="color-use">Labels, Meta-Text</div></div>
+    </div>
+    <div class="color-card">
+      <div class="color-swatch" style="background:#BBBBBB;"></div>
+      <div class="color-info"><div class="color-name">Grey 5</div><div class="color-hex">#BBBBBB</div><div class="color-use">Body-Text Secondary</div></div>
+    </div>
+  </div>
+
+  <div class="section-label" style="margin-top:3rem;margin-bottom:1rem;">Status & System</div>
+  <div class="color-grid">
+    <div class="color-card">
+      <div class="color-swatch" style="background:#22C55E;"></div>
+      <div class="color-info"><div class="color-name">Live Green</div><div class="color-hex">#22C55E</div><div class="color-use">Online-Status, Erfolg</div></div>
+    </div>
+    <div class="color-card">
+      <div class="color-swatch" style="background:#EF4444;"></div>
+      <div class="color-info"><div class="color-name">Error Red</div><div class="color-hex">#EF4444</div><div class="color-use">Fehler, Warnungen</div></div>
+    </div>
+    <div class="color-card">
+      <div class="color-swatch" style="background:#FFF3D6;"></div>
+      <div class="color-info"><div class="color-name">Amber Pale</div><div class="color-hex">#FFF3D6</div><div class="color-use">Badges, Highlights</div></div>
+    </div>
+  </div>
+
+  <div class="section-label" style="margin-top:3rem;margin-bottom:1rem;">CMYK für Print</div>
+  <div class="cmyk-row">
+    <div class="cmyk-card">
+      <div class="cmyk-swatch" style="background:#0A0A0A;"></div>
+      <div class="cmyk-data">
+        <div class="cmyk-name">Black</div>
+        <div class="cmyk-vals">C 0 / M 0 / Y 0 / K 100<br>Pantone: Black C<br>RGB 10/10/10</div>
+      </div>
+    </div>
+    <div class="cmyk-card">
+      <div class="cmyk-swatch" style="background:#E8A020;"></div>
+      <div class="cmyk-data">
+        <div class="cmyk-name">Amber</div>
+        <div class="cmyk-vals">C 0 / M 31 / Y 86 / K 9<br>Pantone: 7409 C<br>RGB 232/160/32</div>
+      </div>
+    </div>
+    <div class="cmyk-card">
+      <div class="cmyk-swatch" style="background:#F5F4F0;"></div>
+      <div class="cmyk-data">
+        <div class="cmyk-name">Off-White</div>
+        <div class="cmyk-vals">C 1 / M 1 / Y 3 / K 4<br>Pantone: 9183 C<br>RGB 245/244/240</div>
+      </div>
+    </div>
+    <div class="cmyk-card">
+      <div class="cmyk-swatch" style="background:#1A1A1A;"></div>
+      <div class="cmyk-data">
+        <div class="cmyk-name">Dark Grey</div>
+        <div class="cmyk-vals">C 0 / M 0 / Y 0 / K 90<br>Pantone: Black 7 C<br>RGB 26/26/26</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<hr class="divider">
+
+<!-- 02 SCHRIFTEN -->
+
+<section id="schriften" class="fade-in">
+  <div class="section-label">02 — Typografie</div>
+  <h2 class="section-title">Schriften</h2>
+
+  <div class="type-specimen">
+    <div class="type-meta">
+      <span class="type-tag">Display</span>
+      <span class="type-tag">Headlines</span>
+      <span class="type-tag">Marke</span>
+    </div>
+    <div style="font-family:'Bebas Neue',sans-serif; font-size:clamp(4rem,10vw,8rem); line-height:1; color:var(--white); letter-spacing:0.05em;">Bebas Neue</div>
+    <div style="font-family:'Bebas Neue',sans-serif; font-size:1.8rem; color:var(--grey-4); letter-spacing:0.08em; margin-top:0.5rem;">NETWORK-OPERATED BRAIN</div>
+    <div class="type-roles">
+      <div class="type-role-row">
+        <span class="type-role-label">H1 Hero</span>
+        <span style="font-family:'Bebas Neue'; font-size:3rem; line-height:1;">Kein Mensch. Kein Warten.</span>
+      </div>
+      <div class="type-role-row">
+        <span class="type-role-label">H2 Section</span>
+        <span style="font-family:'Bebas Neue'; font-size:2rem; line-height:1;">Pricing · Farben · Kontakt</span>
+      </div>
+      <div class="type-role-row">
+        <span class="type-role-label">Preis Display</span>
+        <span style="font-family:'Bebas Neue'; font-size:3.5rem; color:var(--amber); line-height:1;">333 CHF</span>
+      </div>
+    </div>
+    <p style="margin-top:1.5rem; font-family:'DM Sans'; font-size:0.8rem; color:var(--grey-4); font-weight:300;">Google Fonts · Kostenlos · Laden: fonts.googleapis.com · Gewichte: 400 (Regular)</p>
+  </div>
+
+  <div class="type-specimen">
+    <div class="type-meta">
+      <span class="type-tag">Mono</span>
+      <span class="type-tag">Labels</span>
+      <span class="type-tag">Code</span>
+      <span class="type-tag">Navigation</span>
+    </div>
+    <div style="font-family:'Space Mono',monospace; font-size:clamp(1.5rem,4vw,3rem); color:var(--white);">Space Mono</div>
+    <div style="font-family:'Space Mono',monospace; font-size:0.9rem; color:var(--amber); letter-spacing:0.2em; text-transform:uppercase; margin-top:0.5rem;">SECTION LABEL · PREISE · TAGS</div>
+    <div class="type-roles">
+      <div class="type-role-row">
+        <span class="type-role-label">Nav Links</span>
+        <span style="font-family:'Space Mono'; font-size:0.7rem; letter-spacing:0.1em; text-transform:uppercase;">PREISE · DEMO · KONTAKT</span>
+      </div>
+      <div class="type-role-row">
+        <span class="type-role-label">Eyebrow Label</span>
+        <span style="font-family:'Space Mono'; font-size:0.65rem; letter-spacing:0.3em; color:var(--amber); text-transform:uppercase;">01 — Farbsystem</span>
+      </div>
+      <div class="type-role-row">
+        <span class="type-role-label">Button Text</span>
+        <span style="font-family:'Space Mono'; font-size:0.75rem; font-weight:700; letter-spacing:0.1em; text-transform:uppercase;">CALL SNOB</span>
+      </div>
+    </div>
+    <p style="margin-top:1.5rem; font-family:'DM Sans'; font-size:0.8rem; color:var(--grey-4); font-weight:300;">Google Fonts · Kostenlos · Gewichte: 400, 700 · Italic verfügbar</p>
+  </div>
+
+  <div class="type-specimen">
+    <div class="type-meta">
+      <span class="type-tag">Body</span>
+      <span class="type-tag">Interface</span>
+      <span class="type-tag">E-Mail</span>
+    </div>
+    <div style="font-family:'DM Sans',sans-serif; font-size:clamp(1.5rem,4vw,2.5rem); color:var(--white); font-weight:300;">DM Sans</div>
+    <div style="font-family:'DM Sans',sans-serif; font-size:1rem; color:var(--grey-5); font-weight:300; max-width:560px; margin-top:0.75rem; line-height:1.7;">Dein AI-Assistent für Calls, Support und Vertrieb. Kein Warten. Kein Pitch. Ruf SNOB an — er weiss, wer du bist.</div>
+    <div class="type-roles">
+      <div class="type-role-row">
+        <span class="type-role-label">Body Regular</span>
+        <span style="font-family:'DM Sans'; font-size:1rem; font-weight:400;">Paragraph Text, Beschreibungen</span>
+      </div>
+      <div class="type-role-row">
+        <span class="type-role-label">Body Light</span>
+        <span style="font-family:'DM Sans'; font-size:1rem; font-weight:300; color:var(--grey-5);">Secondary Text, Details</span>
+      </div>
+      <div class="type-role-row">
+        <span class="type-role-label">Body Medium</span>
+        <span style="font-family:'DM Sans'; font-size:1rem; font-weight:500;">Wichtige Aussagen, Preis-Features</span>
+      </div>
+    </div>
+    <p style="margin-top:1.5rem; font-family:'DM Sans'; font-size:0.8rem; color:var(--grey-4); font-weight:300;">Google Fonts · Optical size 9–40 · Gewichte: 300, 400, 500, 700 · Italic verfügbar</p>
+  </div>
+
+  <div style="background:var(--grey-1); border:1px solid var(--grey-2); padding:2rem; border-radius:var(--radius); margin-top:2rem;">
+    <div class="section-label" style="margin-bottom:1rem;">Fallback-Stack (kein Internet / E-Mail)</div>
+    <div style="font-family:var(--font-mono); font-size:0.75rem; color:var(--grey-5); line-height:2;">
+      Display:&nbsp;&nbsp; <strong style="color:var(--amber);">'Bebas Neue', 'Impact', 'Arial Narrow', sans-serif</strong><br>
+      Mono:&nbsp;&nbsp;&nbsp;&nbsp; <strong style="color:var(--amber);">'Space Mono', 'Courier New', 'Courier', monospace</strong><br>
+      Body:&nbsp;&nbsp;&nbsp;&nbsp; <strong style="color:var(--amber);">'DM Sans', 'Helvetica Neue', 'Arial', sans-serif</strong><br>
+      E-Mail:&nbsp;&nbsp; <strong style="color:var(--amber);">'Helvetica Neue', 'Arial', sans-serif (nur websafe)</strong>
+    </div>
+  </div>
+</section>
+
+<hr class="divider">
+
+<!-- 03 LOGO -->
+
+<section id="logo" class="fade-in">
+  <div class="section-label">03 — Logo & Marke</div>
+  <h2 class="section-title">Logo</h2>
+
+  <div class="logo-grid">
+    <div class="logo-box logo-dark">
+      <span class="logo-box-label">Standard · Dark</span>
+      <div class="logo-wordmark" style="font-size:3.5rem; color:var(--white);">goSNOB</div>
+      <div style="font-family:var(--font-mono); font-size:0.55rem; letter-spacing:0.3em; color:var(--amber);">.AI</div>
+    </div>
+    <div class="logo-box logo-dark">
+      <span class="logo-box-label">Amber · Dark</span>
+      <div class="logo-wordmark" style="font-size:3.5rem; color:var(--amber);">goSNOB</div>
+      <div style="font-family:var(--font-mono); font-size:0.55rem; letter-spacing:0.3em; color:var(--white);">.AI</div>
+    </div>
+    <div class="logo-box logo-light">
+      <span class="logo-box-label">Standard · Light</span>
+      <div class="logo-wordmark" style="font-size:3.5rem; color:var(--black);">goSNOB</div>
+      <div style="font-family:var(--font-mono); font-size:0.55rem; letter-spacing:0.3em; color:#888;">.AI</div>
+    </div>
+    <div class="logo-box logo-amber-bg">
+      <span class="logo-box-label" style="color:rgba(0,0,0,0.5);">Amber BG</span>
+      <div class="logo-wordmark" style="font-size:3.5rem; color:var(--black);">goSNOB</div>
+      <div style="font-family:var(--font-mono); font-size:0.55rem; letter-spacing:0.3em; color:rgba(0,0,0,0.6);">.AI</div>
+    </div>
+  </div>
+
+  <div style="display:grid; grid-template-columns:repeat(auto-fill,minmax(200px,1fr)); gap:1rem; margin-top:1.5rem;">
+    <div class="logo-box logo-dark" style="padding:2rem;">
+      <span class="logo-box-label">Monogramm · gS</span>
+      <div class="logo-monogram" style="width:64px;height:64px;font-size:1.8rem;">gS</div>
+      <div style="font-family:var(--font-mono);font-size:0.55rem;color:var(--grey-4);text-align:center;">Avatar · Favicon · Badge</div>
+    </div>
+    <div class="logo-box logo-dark" style="padding:2rem;">
+      <span class="logo-box-label">Wortmarke solo</span>
+      <div style="font-family:'Bebas Neue'; font-size:2.5rem; letter-spacing:0.15em; color:var(--white);">SNOB</div>
+      <div style="font-family:var(--font-mono);font-size:0.55rem;color:var(--grey-4);text-align:center;">Standalone · Präsentationen</div>
+    </div>
+    <div class="logo-box logo-dark" style="padding:2rem;">
+      <span class="logo-box-label">Network Tag</span>
+      <div style="font-family:'Space Mono'; font-size:0.6rem; letter-spacing:0.2em; color:var(--amber); text-transform:uppercase; text-align:center;">Network-Operated Brain</div>
+      <div style="font-family:'Bebas Neue'; font-size:2rem; letter-spacing:0.15em; color:var(--white); margin-top:0.25rem;">Basel · CH</div>
+    </div>
+  </div>
+
+  <div style="background:var(--grey-1); border:1px solid var(--grey-2); padding:2rem; margin-top:2rem; border-radius:var(--radius);">
+    <div class="section-label" style="margin-bottom:1.5rem;">Logo-Schutzraum & Regeln</div>
+    <div class="rule-list">
+      <div class="rule-item"><span class="rule-num">→</span><span class="rule-text"><strong>Schutzraum:</strong> Mindestens die Höhe des «S» in SNOB rundherum frei lassen.</span></div>
+      <div class="rule-item"><span class="rule-num">→</span><span class="rule-text"><strong>Mindestgrösse Digital:</strong> Wortmarke min. 80px Breite · Monogramm min. 24px.</span></div>
+      <div class="rule-item"><span class="rule-num">→</span><span class="rule-text"><strong>Mindestgrösse Print:</strong> Wortmarke min. 20mm · Monogramm min. 8mm.</span></div>
+      <div class="rule-item"><span class="rule-num">✗</span><span class="rule-text"><strong>Niemals:</strong> Verzerren, rotieren (ausser 90°), Farben verändern, Schatten/Effekte hinzufügen.</span></div>
+      <div class="rule-item"><span class="rule-num">✗</span><span class="rule-text"><strong>Niemals:</strong> Logo auf Hintergründen platzieren, die zu wenig Kontrast bieten.</span></div>
+    </div>
+  </div>
+</section>
+
+<hr class="divider">
+
+<!-- 04 KOMPONENTEN -->
+
+<section id="komponenten" class="fade-in">
+  <div class="section-label">04 — UI-Komponenten</div>
+  <h2 class="section-title">Komponenten</h2>
+
+  <div class="component-grid">
+
+```
+<!-- Buttons -->
+<div class="component-card">
+  <div class="component-title">Buttons</div>
+  <div class="btn-row" style="flex-direction:column; align-items:flex-start;">
+    <a href="#" class="btn btn-primary">Call SNOB →</a>
+    <a href="#" class="btn btn-primary btn-sm">Anfragen</a>
+    <a href="#" class="btn btn-outline">Dashboard öffnen</a>
+    <a href="#" class="btn btn-ghost">Mehr erfahren ↓</a>
+  </div>
+</div>
+
+<!-- Badges -->
+<div class="component-card">
+  <div class="component-title">Badges & Status</div>
+  <div style="display:flex; flex-direction:column; gap:0.75rem; align-items:flex-start;">
+    <span class="badge badge-live"><span class="dot-live"></span> SNOB ONLINE</span>
+    <span class="badge badge-amber">Swiss Made</span>
+    <span class="badge badge-outline">DE / EN / FR</span>
+    <span class="badge badge-outline">Basel · CH</span>
+  </div>
+</div>
+
+<!-- Pricing Card -->
+<div class="component-card" style="background:var(--black);">
+  <div class="component-title">Pricing Card</div>
+  <div class="pricing-demo featured">
+    <div class="pricing-plan">GoFULL</div>
+    <div class="pricing-price">777 <span class="pricing-period">CHF / Mon.</span></div>
+    <ul class="pricing-list">
+      <li>Alles aus Basic</li>
+      <li>CRM & Kalender</li>
+      <li>Outbound Kampagnen</li>
+      <li>Priority Support</li>
+    </ul>
+    <a href="#" class="btn btn-primary" style="width:100%; justify-content:center;">Anfragen</a>
+  </div>
+</div>
+
+<!-- Chat Widget -->
+<div class="component-card" style="background:var(--black);">
+  <div class="component-title">Chat Widget</div>
+  <div class="chat-widget-demo">
+    <div class="chat-header">
+      <div class="chat-avatar">gS</div>
+      <div>
+        <div class="chat-name">SNOB</div>
+        <div class="chat-status">● Online</div>
+      </div>
+    </div>
+    <div class="chat-body">
+      <div class="chat-bubble chat-bubble-snob">Hallo! Wie kann ich dir helfen?</div>
+      <div class="chat-bubble chat-bubble-user">Was kostet Basic?</div>
+      <div class="chat-bubble chat-bubble-snob">333 CHF/Monat. Enthält 2500 Minuten, AI Calls und Dashboard.</div>
+    </div>
+    <div class="chat-input-bar">
+      <input type="text" placeholder="Schreib etwas…" readonly>
+      <button class="chat-send">→</button>
+    </div>
+  </div>
+</div>
+```
+
+  </div>
+
+  <!-- Spacing System -->
+
+  <div style="margin-top:3rem;">
+    <div class="section-label" style="margin-bottom:1.5rem;">Spacing-System (8pt Grid)</div>
+    <div class="spacing-row"><div class="spacing-block" style="width:4px;"></div><span class="spacing-label">2px — 0.125rem</span><span style="font-family:var(--font-mono);font-size:0.6rem;color:var(--grey-4);">Interne Details</span></div>
+    <div class="spacing-row"><div class="spacing-block" style="width:8px;"></div><span class="spacing-label">4px — 0.25rem</span><span style="font-family:var(--font-mono);font-size:0.6rem;color:var(--grey-4);">Kleine Gaps</span></div>
+    <div class="spacing-row"><div class="spacing-block" style="width:16px;"></div><span class="spacing-label">8px — 0.5rem</span><span style="font-family:var(--font-mono);font-size:0.6rem;color:var(--grey-4);">Icon-Text Gap</span></div>
+    <div class="spacing-row"><div class="spacing-block" style="width:32px;"></div><span class="spacing-label">16px — 1rem</span><span style="font-family:var(--font-mono);font-size:0.6rem;color:var(--grey-4);">Padding Components</span></div>
+    <div class="spacing-row"><div class="spacing-block" style="width:64px;"></div><span class="spacing-label">32px — 2rem</span><span style="font-family:var(--font-mono);font-size:0.6rem;color:var(--grey-4);">Section Gap</span></div>
+    <div class="spacing-row"><div class="spacing-block" style="width:128px;"></div><span class="spacing-label">64px — 4rem</span><span style="font-family:var(--font-mono);font-size:0.6rem;color:var(--grey-4);">Section Padding</span></div>
+    <div class="spacing-row"><div class="spacing-block" style="width:192px;"></div><span class="spacing-label">96px — 6rem</span><span style="font-family:var(--font-mono);font-size:0.6rem;color:var(--grey-4);">Hero Padding</span></div>
+  </div>
+</section>
+
+<hr class="divider">
+
+<!-- 05 MOTION -->
+
+<section id="motion" class="fade-in">
+  <div class="section-label">05 — Motion & Interaktion</div>
+  <h2 class="section-title">Motion</h2>
+
+  <div class="section-label" style="margin-bottom:1rem;">Hover States — interaktiv testen</div>
+  <div class="motion-demo">
+    <div class="motion-box hover-lift">LIFT<br>hover</div>
+    <div class="motion-box hover-scale">SCALE<br>hover</div>
+    <div class="motion-box hover-fill">FILL<br>hover</div>
+    <div class="motion-box hover-glow">GLOW<br>hover</div>
+    <div class="motion-pulse">PULSE<br>live</div>
+  </div>
+
+  <div style="margin-top:3rem;">
+    <div class="section-label" style="margin-bottom:1.5rem;">Timing-Tokens</div>
+    <div class="email-spec">
+      <div class="spec-row"><span class="spec-key">Micro (hover)</span><span class="spec-value"><strong>150ms</strong> ease — Buttons, Links, Icons</span></div>
+      <div class="spec-row"><span class="spec-key">Short</span><span class="spec-value"><strong>200ms</strong> ease — Farb-Transitions, Borders</span></div>
+      <div class="spec-row"><span class="spec-key">Medium</span><span class="spec-value"><strong>300ms</strong> ease-out — Panels, Cards</span></div>
+      <div class="spec-row"><span class="spec-key">Long (Page)</span><span class="spec-value"><strong>600ms</strong> ease — Fade-In on scroll, Hero</span></div>
+      <div class="spec-row"><span class="spec-key">Pulse (Live)</span><span class="spec-value"><strong>2–2.5s</strong> infinite — Status-Indikatoren</span></div>
+      <div class="spec-row"><span class="spec-key">Easing</span><span class="spec-value"><strong>ease</strong> für Hovering · <strong>ease-out</strong> für Einblenden · <strong>ease-in-out</strong> für Loop</span></div>
+    </div>
+  </div>
+
+  <div style="margin-top:3rem;">
+    <div class="section-label" style="margin-bottom:1.5rem;">Animationsregeln</div>
+    <div class="rule-list">
+      <div class="rule-item"><span class="rule-num">01</span><span class="rule-text"><strong>Kein Dekor ohne Funktion.</strong> Jede Animation erklärt eine Zustandsänderung oder führt Augen.</span></div>
+      <div class="rule-item"><span class="rule-num">02</span><span class="rule-text"><strong>Nicht zu viel.</strong> Max. 2–3 animierte Elemente gleichzeitig sichtbar.</span></div>
+      <div class="rule-item"><span class="rule-num">03</span><span class="rule-text"><strong>prefers-reduced-motion respektieren.</strong> Alle Animationen per Media Query deaktivierbar.</span></div>
+      <div class="rule-item"><span class="rule-num">04</span><span class="rule-text"><strong>Hero-Intro:</strong> Staggered Fade-In — Eyebrow → Title → Sub → Badge (je +80ms Delay).</span></div>
+    </div>
+  </div>
+</section>
+
+<hr class="divider">
+
+<!-- 06 DIGITAL RULES -->
+
+<div class="full-bleed" id="digital">
+  <div class="full-bleed-inner fade-in">
+    <div class="section-label">06 — Digital Rules</div>
+    <h2 class="section-title">Was im Netz<br>interaktiv sein muss</h2>
+
+```
+<div style="display:grid; grid-template-columns:repeat(auto-fill,minmax(300px,1fr)); gap:1.5rem; margin-top:1rem;">
+
+  <div class="voice-card">
+    <h4>Navigation</h4>
+    <div class="rule-list" style="gap:0;">
+      <div class="rule-item" style="padding:0.6rem 0;"><span class="rule-num">→</span><span class="rule-text" style="font-size:0.8rem;">Alle Links müssen <strong>:hover + :focus</strong> States haben (Farbe: Amber)</span></div>
+      <div class="rule-item" style="padding:0.6rem 0;"><span class="rule-num">→</span><span class="rule-text" style="font-size:0.8rem;">Mobile Nav als <strong>Hamburger/Drawer</strong> · Touch-Target min. 44px</span></div>
+      <div class="rule-item" style="padding:0.6rem 0;"><span class="rule-num">→</span><span class="rule-text" style="font-size:0.8rem;">Aktive Seite visuell markiert (Amber Unterlinie)</span></div>
+    </div>
+  </div>
+
+  <div class="voice-card">
+    <h4>Buttons & CTAs</h4>
+    <div class="rule-list" style="gap:0;">
+      <div class="rule-item" style="padding:0.6rem 0;"><span class="rule-num">→</span><span class="rule-text" style="font-size:0.8rem;"><strong>Primär-CTA</strong> immer Amber · Hover: Amber-Hot + lift</span></div>
+      <div class="rule-item" style="padding:0.6rem 0;"><span class="rule-num">→</span><span class="rule-text" style="font-size:0.8rem;">Lade-State: Spinner ersetzen Text · Button disabled</span></div>
+      <div class="rule-item" style="padding:0.6rem 0;"><span class="rule-num">→</span><span class="rule-text" style="font-size:0.8rem;">Tel-Links (<strong>tel:</strong>) auf Mobile immer als Button · kein reiner Text-Link</span></div>
+    </div>
+  </div>
+
+  <div class="voice-card">
+    <h4>Formulare & Inputs</h4>
+    <div class="rule-list" style="gap:0;">
+      <div class="rule-item" style="padding:0.6rem 0;"><span class="rule-num">→</span><span class="rule-text" style="font-size:0.8rem;"><strong>:focus</strong> = Amber border 1px · outline:none aber ring sichtbar</span></div>
+      <div class="rule-item" style="padding:0.6rem 0;"><span class="rule-num">→</span><span class="rule-text" style="font-size:0.8rem;">Fehlermeldungen inline, rot, sofort nach Blur</span></div>
+      <div class="rule-item" style="padding:0.6rem 0;"><span class="rule-num">→</span><span class="rule-text" style="font-size:0.8rem;">Erfolg: grüner Checkmark-State, kein Reload</span></div>
+    </div>
+  </div>
+
+  <div class="voice-card">
+    <h4>Kalkulator / Slider</h4>
+    <div class="rule-list" style="gap:0;">
+      <div class="rule-item" style="padding:0.6rem 0;"><span class="rule-num">→</span><span class="rule-text" style="font-size:0.8rem;">Werte ändern sich <strong>live ohne Submit</strong></span></div>
+      <div class="rule-item" style="padding:0.6rem 0;"><span class="rule-num">→</span><span class="rule-text" style="font-size:0.8rem;">Empfehlung animiert ein (fade/slide) wenn Wert wechselt</span></div>
+      <div class="rule-item" style="padding:0.6rem 0;"><span class="rule-num">→</span><span class="rule-text" style="font-size:0.8rem;">Slider-Thumb: Amber · Track: Grey-2 gefüllt Amber</span></div>
+    </div>
+  </div>
+
+  <div class="voice-card">
+    <h4>Scroll & Page Load</h4>
+    <div class="rule-list" style="gap:0;">
+      <div class="rule-item" style="padding:0.6rem 0;"><span class="rule-num">→</span><span class="rule-text" style="font-size:0.8rem;">Sections via <strong>IntersectionObserver</strong> fade-in beim Scrollen</span></div>
+      <div class="rule-item" style="padding:0.6rem 0;"><span class="rule-num">→</span><span class="rule-text" style="font-size:0.8rem;">Hero lädt <strong>staggered</strong>: Eyebrow → H1 → Sub → Badge</span></div>
+      <div class="rule-item" style="padding:0.6rem 0;"><span class="rule-num">→</span><span class="rule-text" style="font-size:0.8rem;">Kein sichtbares FOUC (Flash of unstyled content)</span></div>
+    </div>
+  </div>
+
+  <div class="voice-card">
+    <h4>Chat Widget</h4>
+    <div class="rule-list" style="gap:0;">
+      <div class="rule-item" style="padding:0.6rem 0;"><span class="rule-num">→</span><span class="rule-text" style="font-size:0.8rem;"><strong>Immer sichtbar</strong> (fixed bottom-right) · min. z-index 1000</span></div>
+      <div class="rule-item" style="padding:0.6rem 0;"><span class="rule-num">→</span><span class="rule-text" style="font-size:0.8rem;">Öffnen/Schliessen: smooth slide-up/down 300ms</span></div>
+      <div class="rule-item" style="padding:0.6rem 0;"><span class="rule-num">→</span><span class="rule-text" style="font-size:0.8rem;">Online-Badge pulsiert · Amber Akzent im Header</span></div>
+    </div>
+  </div>
+
+  <div class="voice-card">
+    <h4>Accessibility</h4>
+    <div class="rule-list" style="gap:0;">
+      <div class="rule-item" style="padding:0.6rem 0;"><span class="rule-num">→</span><span class="rule-text" style="font-size:0.8rem;">Farbkontrast min. <strong>WCAG AA</strong> (4.5:1 Body, 3:1 Large Text)</span></div>
+      <div class="rule-item" style="padding:0.6rem 0;"><span class="rule-num">→</span><span class="rule-text" style="font-size:0.8rem;">Alle interaktiven Elemente per <strong>Tastatur</strong> erreichbar</span></div>
+      <div class="rule-item" style="padding:0.6rem 0;"><span class="rule-num">→</span><span class="rule-text" style="font-size:0.8rem;">alt-Tags auf alle Bilder · aria-labels auf Icons</span></div>
+    </div>
+  </div>
+
+  <div class="voice-card">
+    <h4>Performance</h4>
+    <div class="rule-list" style="gap:0;">
+      <div class="rule-item" style="padding:0.6rem 0;"><span class="rule-num">→</span><span class="rule-text" style="font-size:0.8rem;">Fonts via <strong>preconnect + display:swap</strong> laden</span></div>
+      <div class="rule-item" style="padding:0.6rem 0;"><span class="rule-num">→</span><span class="rule-text" style="font-size:0.8rem;">CSS-only Animationen bevorzugen (kein JS für Hover)</span></div>
+      <div class="rule-item" style="padding:0.6rem 0;"><span class="rule-num">→</span><span class="rule-text" style="font-size:0.8rem;">LCP Ziel: <strong>&lt;2.5s</strong> · CLS: <strong>&lt;0.1</strong></span></div>
+    </div>
+  </div>
+
+</div>
+```
+
+  </div>
+</div>
+
+<!-- 07 PRINT & EMAIL -->
+
+<section id="print" class="fade-in">
+  <div class="section-label">07 — Print & E-Mail</div>
+  <h2 class="section-title">Print & E-Mail</h2>
+
+  <div class="print-cols">
+    <div>
+      <div class="section-label" style="margin-bottom:1rem;">Print — Spezifikationen</div>
+      <div class="email-spec">
+        <div class="spec-row"><span class="spec-key">Headline</span><span class="spec-value"><strong>Bebas Neue</strong> · Bold</span></div>
+        <div class="spec-row"><span class="spec-key">Body</span><span class="spec-value"><strong>DM Sans</strong> Light 300 / Regular 400</span></div>
+        <div class="spec-row"><span class="spec-key">Labels</span><span class="spec-value"><strong>Space Mono</strong> Bold, Uppercase</span></div>
+        <div class="spec-row"><span class="spec-key">Primärfarbe</span><span class="spec-value"><strong>Schwarz</strong> #0A0A0A · C0/M0/Y0/K100</span></div>
+        <div class="spec-row"><span class="spec-key">Akzent</span><span class="spec-value"><strong>Amber</strong> Pantone 7409 C</span></div>
+        <div class="spec-row"><span class="spec-key">Papierwahl</span><span class="spec-value">Mattes Papier 100–120g (kein Hochglanz)</span></div>
+        <div class="spec-row"><span class="spec-key">Mindest-Textgrösse</span><span class="spec-value">8pt Body · 6pt Fusszeile</span></div>
+        <div class="spec-row"><span class="spec-key">Hintergrund</span><span class="spec-value">Weiss oder Off-White · kein Schwarz (Kosten)</span></div>
+        <div class="spec-row"><span class="spec-key">Linien & Divider</span><span class="spec-value">0.25pt / 0.5pt Amber oder Grau</span></div>
+        <div class="spec-row"><span class="spec-key">Bleed</span><span class="spec-value">3mm auf allen Seiten</span></div>
+      </div>
+    </div>
+
+```
+<div>
+  <div class="section-label" style="margin-bottom:1rem;">E-Mail — Technische Regeln</div>
+  <div class="email-spec">
+    <div class="spec-row"><span class="spec-key">Schrift</span><span class="spec-value"><strong>'Helvetica Neue', Arial, sans-serif</strong> — keine Custom Fonts</span></div>
+    <div class="spec-row"><span class="spec-key">Headline E-Mail</span><span class="spec-value">Arial Black / Helvetica Bold · simuliert Bebas</span></div>
+    <div class="spec-row"><span class="spec-key">Breite</span><span class="spec-value">Max. <strong>600px</strong> · 100% auf Mobile</span></div>
+    <div class="spec-row"><span class="spec-key">Hintergrund</span><span class="spec-value">#0A0A0A (Dark) oder #FFFFFF (Light-fallback)</span></div>
+    <div class="spec-row"><span class="spec-key">Textfarbe</span><span class="spec-value">#F5F4F0 auf Dunkel · #0A0A0A auf Hell</span></div>
+    <div class="spec-row"><span class="spec-key">CTA-Button</span><span class="spec-value">bgcolor="#E8A020" · color="#0A0A0A" · kein CSS-Hover</span></div>
+    <div class="spec-row"><span class="spec-key">Tabellen</span><span class="spec-value">Table-Layout · kein Flexbox/Grid</span></div>
+    <div class="spec-row"><span class="spec-key">Bilder</span><span class="spec-value">alt-Text immer · max. 600px Breite</span></div>
+    <div class="spec-row"><span class="spec-key">Zeilenabstand</span><span class="spec-value">line-height: 1.6 inline style</span></div>
+    <div class="spec-row"><span class="spec-key">Signatur</span><span class="spec-value">Name · Titel · goSNOB.ai · +41 61 539 13 99</span></div>
+  </div>
+</div>
+```
+
+  </div>
+
+  <!-- E-Mail Signatur Preview -->
+
+  <div style="margin-top:2rem;">
+    <div class="section-label" style="margin-bottom:1rem;">E-Mail Signatur — Vorlage</div>
+    <div style="background:#fff; padding:2rem; border-radius:var(--radius); border:1px solid var(--grey-2); max-width:500px;">
+      <div style="font-family:Arial Black,'Helvetica Neue',Arial; font-size:15px; font-weight:900; color:#0A0A0A; letter-spacing:1px;">VORNAME NACHNAME</div>
+      <div style="font-family:'Helvetica Neue',Arial; font-size:12px; color:#888; margin-top:2px; letter-spacing:1px; text-transform:uppercase;">Position · goSNOB.ai</div>
+      <div style="border-top:2px solid #E8A020; margin:10px 0; width:40px;"></div>
+      <div style="font-family:'Helvetica Neue',Arial; font-size:12px; color:#444; line-height:1.7;">
+        <a href="tel:0041615391399" style="color:#E8A020; text-decoration:none;">+41 61 539 13 99</a><br>
+        <a href="mailto:hello@gosnob.ai" style="color:#E8A020; text-decoration:none;">hello@gosnob.ai</a><br>
+        <a href="https://goSNOB.ai" style="color:#888; text-decoration:none;">goSNOB.ai</a> · Basel, Switzerland
+      </div>
+      <div style="margin-top:12px; font-family:Arial Black; font-size:11px; color:#0A0A0A; letter-spacing:2px;">goSNOB.ai</div>
+      <div style="font-family:'Helvetica Neue',Arial; font-size:9px; color:#aaa; letter-spacing:1px; margin-top:2px; text-transform:uppercase;">Network-Operated Brain · Swiss Made</div>
+    </div>
+  </div>
+</section>
+
+<hr class="divider">
+
+<!-- 08 STIMME -->
+
+<section id="stimme" class="fade-in">
+  <div class="section-label">08 — Sprache & Ton</div>
+  <h2 class="section-title">Stimme</h2>
+
+  <div class="voice-grid">
+    <div class="voice-card">
+      <h4>Tonalität</h4>
+      <div class="rule-list" style="gap:0;">
+        <div class="rule-item" style="padding:0.6rem 0;"><span class="rule-num">→</span><span class="rule-text" style="font-size:0.85rem;"><strong>Direkt.</strong> Kein Bullshit. Keine 5-Wort-Begrüssung.</span></div>
+        <div class="rule-item" style="padding:0.6rem 0;"><span class="rule-num">→</span><span class="rule-text" style="font-size:0.85rem;"><strong>Selbstsicher.</strong> SNOB braucht sich nicht zu erklären.</span></div>
+        <div class="rule-item" style="padding:0.6rem 0;"><span class="rule-num">→</span><span class="rule-text" style="font-size:0.85rem;"><strong>Swiss.</strong> Präzise. Keine Übertreibungen.</span></div>
+        <div class="rule-item" style="padding:0.6rem 0;"><span class="rule-num">→</span><span class="rule-text" style="font-size:0.85rem;"><strong>Leicht ironisch.</strong> Nie arrogant.</span></div>
+      </div>
+    </div>
+
+```
+<div class="voice-card">
+  <h4>✓ So spricht SNOB</h4>
+  <p class="voice-example">«Kein Mensch. Kein Warten. Nur SNOB.»</p>
+  <p class="voice-example">«Ruf an. Jetzt. Kostenlos.»</p>
+  <p class="voice-example">«SNOB weiss, wer du bist.»</p>
+  <p class="voice-example">«333 CHF. Fertig.»</p>
+  <p class="voice-example">«Kein Sales-Pitch.»</p>
+</div>
+
+<div class="voice-card">
+  <h4>✗ So nicht</h4>
+  <p class="voice-example" style="color:#EF4444;opacity:0.7;">«Willkommen bei unserer innovativen KI-Lösung!»</p>
+  <p class="voice-example" style="color:#EF4444;opacity:0.7;">«Wir freuen uns, Ihnen mitteilen zu dürfen…»</p>
+  <p class="voice-example" style="color:#EF4444;opacity:0.7;">«Unser state-of-the-art System revolutioniert…»</p>
+  <p class="voice-example" style="color:#EF4444;opacity:0.7;">«Bitte kontaktieren Sie uns für weitere Informationen.»</p>
+</div>
+
+<div class="voice-card">
+  <h4>Sprache DE</h4>
+  <div class="rule-list" style="gap:0;">
+    <div class="rule-item" style="padding:0.6rem 0;"><span class="rule-num">→</span><span class="rule-text" style="font-size:0.8rem;">Du (nicht Sie) · ausser in offiziellen Verträgen</span></div>
+    <div class="rule-item" style="padding:0.6rem 0;"><span class="rule-num">→</span><span class="rule-text" style="font-size:0.8rem;">Kurze Sätze. Punkte statt Kommas wo möglich.</span></div>
+    <div class="rule-item" style="padding:0.6rem 0;"><span class="rule-num">→</span><span class="rule-text" style="font-size:0.8rem;">Grossbuchstaben für Betonung: «Nur SNOB»</span></div>
+  </div>
+</div>
+
+<div class="voice-card">
+  <h4>Zahlen & Preise</h4>
+  <div class="rule-list" style="gap:0;">
+    <div class="rule-item" style="padding:0.6rem 0;"><span class="rule-num">→</span><span class="rule-text" style="font-size:0.8rem;">Immer <strong>CHF</strong> (nicht «Fr.» oder «SFr.»)</span></div>
+    <div class="rule-item" style="padding:0.6rem 0;"><span class="rule-num">→</span><span class="rule-text" style="font-size:0.8rem;">Preise gross, scharf: <strong>333 CHF</strong> — keine Rappen ohne Grund</span></div>
+    <div class="rule-item" style="padding:0.6rem 0;"><span class="rule-num">→</span><span class="rule-text" style="font-size:0.8rem;">Telefon: +41 61 539 13 99 (kein 0 vorne in Signatur)</span></div>
+  </div>
+</div>
+
+<div class="voice-card">
+  <h4>Multilinguale Regeln</h4>
+  <div class="rule-list" style="gap:0;">
+    <div class="rule-item" style="padding:0.6rem 0;"><span class="rule-num">DE</span><span class="rule-text" style="font-size:0.8rem;">Primärsprache · alle Headlines zuerst auf DE</span></div>
+    <div class="rule-item" style="padding:0.6rem 0;"><span class="rule-num">EN</span><span class="rule-text" style="font-size:0.8rem;">International · tech-nah · minimal formell</span></div>
+    <div class="rule-item" style="padding:0.6rem 0;"><span class="rule-num">FR</span><span class="rule-text" style="font-size:0.8rem;">Für Romandie · leicht formeller als DE</span></div>
+    <div class="rule-item" style="padding:0.6rem 0;"><span class="rule-num">→</span><span class="rule-text" style="font-size:0.8rem;">SNOB bleibt immer SNOB — kein übersetzen</span></div>
+  </div>
+</div>
+```
+
+  </div>
+</section>
+
+<hr class="divider">
+
+<!-- QUICK REFERENCE -->
+
+<div class="full-bleed">
+  <div class="full-bleed-inner fade-in">
+    <div class="section-label">Quick Reference</div>
+    <h2 class="section-title">Das Wichtigste<br>auf einen Blick</h2>
+    <div class="email-spec" style="margin-top:1.5rem;">
+      <div class="spec-row"><span class="spec-key">Primärfarbe</span><span class="spec-value">Schwarz <strong>#0A0A0A</strong></span></div>
+      <div class="spec-row"><span class="spec-key">Akzentfarbe</span><span class="spec-value">Amber <strong>#E8A020</strong> · Hover: #FF8C00</span></div>
+      <div class="spec-row"><span class="spec-key">Textfarbe hell</span><span class="spec-value">Off-White <strong>#F5F4F0</strong></span></div>
+      <div class="spec-row"><span class="spec-key">Font Display</span><span class="spec-value"><strong>Bebas Neue</strong> — Headlines, Preise, Wortmarke</span></div>
+      <div class="spec-row"><span class="spec-key">Font Mono</span><span class="spec-value"><strong>Space Mono</strong> — Labels, Nav, Buttons, Code</span></div>
+      <div class="spec-row"><span class="spec-key">Font Body</span><span class="spec-value"><strong>DM Sans</strong> — Fliesstext, UI, Beschreibungen</span></div>
+      <div class="spec-row"><span class="spec-key">Font E-Mail</span><span class="spec-value"><strong>Helvetica Neue, Arial</strong> — websafe only</span></div>
+      <div class="spec-row"><span class="spec-key">Border Radius</span><span class="spec-value">2px — fast keine Rundung = technisch, präzise</span></div>
+      <div class="spec-row"><span class="spec-key">Grid</span><span class="spec-value">8pt Base-Spacing · max-width 1200px</span></div>
+      <div class="spec-row"><span class="spec-key">Transitions</span><span class="spec-value">150–300ms ease · Hover immer mit State</span></div>
+      <div class="spec-row"><span class="spec-key">Stimme</span><span class="spec-value">Direkt. Kurz. Swiss. Kein Pitch.</span></div>
+      <div class="spec-row"><span class="spec-key">Marke</span><span class="spec-value"><strong>SNOB</strong> immer Grossbuchstaben · goSNOB.ai mit Kleinbuchstaben «go»</span></div>
+    </div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+
+<footer>
+  <div class="footer-logo">goSNOB.ai</div>
+  <div class="footer-sub">Corporate Identity Guide · Version 1.0 · Basel, Switzerland · 2026</div>
+  <div style="font-family:var(--font-mono);font-size:0.55rem;color:var(--grey-3);margin-top:1rem;letter-spacing:0.1em;">Network-Operated Brain · Founded by Timothy Jordi & Jan Mironiuk · Swiss Made</div>
+</footer>
+
+<script>
+  // Scroll fade-in
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        e.target.classList.add('visible');
+        observer.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.1 });
+
+  document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+
+  // Copy hex on click
+  document.querySelectorAll('.color-hex').forEach(el => {
+    el.classList.add('copyable');
+    el.title = 'Kopieren';
+    el.style.cursor = 'pointer';
+    el.addEventListener('click', () => {
+      navigator.clipboard.writeText(el.textContent).then(() => {
+        el.classList.add('copied');
+        setTimeout(() => el.classList.remove('copied'), 1500);
+      });
+    });
+  });
+</script>
+
+</body>
+</html>
